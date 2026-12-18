@@ -1,0 +1,3593 @@
+{
+  "year": 2026,
+  "week": 12,
+  "scoreboard": [
+    {
+      "matchupKey": "2026-w12-m01",
+      "homeTeamKey": "2026-t09",
+      "awayTeamKey": "2026-t04",
+      "homeScore": 150.88,
+      "awayScore": 197.06,
+      "winnerTeamKey": "2026-t04",
+      "matchupType": "NONE",
+      "isPlayoff": false
+    },
+    {
+      "matchupKey": "2026-w12-m02",
+      "homeTeamKey": "2026-t05",
+      "awayTeamKey": "2026-t03",
+      "homeScore": 152.04,
+      "awayScore": 197.18,
+      "winnerTeamKey": "2026-t03",
+      "matchupType": "NONE",
+      "isPlayoff": false
+    },
+    {
+      "matchupKey": "2026-w12-m03",
+      "homeTeamKey": "2026-t02",
+      "awayTeamKey": "2026-t12",
+      "homeScore": 206.7,
+      "awayScore": 157.9,
+      "winnerTeamKey": "2026-t02",
+      "matchupType": "NONE",
+      "isPlayoff": false
+    },
+    {
+      "matchupKey": "2026-w12-m04",
+      "homeTeamKey": "2026-t06",
+      "awayTeamKey": "2026-t11",
+      "homeScore": 202.8,
+      "awayScore": 145.14,
+      "winnerTeamKey": "2026-t06",
+      "matchupType": "NONE",
+      "isPlayoff": false
+    },
+    {
+      "matchupKey": "2026-w12-m05",
+      "homeTeamKey": "2026-t13",
+      "awayTeamKey": "2026-t10",
+      "homeScore": 244.2,
+      "awayScore": 194.58,
+      "winnerTeamKey": "2026-t13",
+      "matchupType": "NONE",
+      "isPlayoff": false
+    }
+  ],
+  "boxScores": [
+    {
+      "matchupKey": "2026-w12-m01",
+      "homeTeamKey": "2026-t09",
+      "awayTeamKey": "2026-t04",
+      "homeScore": 150.88,
+      "awayScore": 197.06,
+      "winnerTeamKey": "2026-t04",
+      "matchupType": "NONE",
+      "isPlayoff": false,
+      "homeProjected": 180.79000000000002,
+      "awayProjected": 177.31,
+      "homeLineup": [
+        {
+          "key": "espn-4426515",
+          "playerId": 4426515,
+          "name": "Puka Nacua",
+          "position": "WR",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "LAR",
+          "proOpponent": "GB",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4426502",
+          "playerId": 4426502,
+          "name": "Drake London",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "ATL",
+          "proOpponent": "MIN",
+          "points": 21.8,
+          "projectedPoints": 15.74,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4567048",
+          "playerId": 4567048,
+          "name": "Kenneth Walker III",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "KC",
+          "proOpponent": "BUF",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4596448",
+          "playerId": 4596448,
+          "name": "Bucky Irving",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "TB",
+          "proOpponent": "CAR",
+          "points": 37.7,
+          "projectedPoints": 23.03,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4047365",
+          "playerId": 4047365,
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "GB",
+          "proOpponent": "LAR",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4036378",
+          "playerId": 4036378,
+          "name": "Jordan Love",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "GB",
+          "proOpponent": "LAR",
+          "points": 8.62,
+          "projectedPoints": 13.71,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4678008",
+          "playerId": 4678008,
+          "name": "Jonathon Brooks",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "CAR",
+          "proOpponent": "TB",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4870653",
+          "playerId": 4870653,
+          "name": "KC Concepcion",
+          "position": "WR",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "CLE",
+          "proOpponent": "LV",
+          "points": 11.3,
+          "projectedPoints": 12.93,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4710714",
+          "playerId": 4710714,
+          "name": "De'Zhaun Stribling",
+          "position": "WR",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn--16023",
+          "playerId": -16023,
+          "name": "Steelers D/ST",
+          "position": "D/ST",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "PIT",
+          "proOpponent": "DEN",
+          "points": 27,
+          "projectedPoints": 9.11,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4685382",
+          "playerId": 4685382,
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "LAC",
+          "proOpponent": "NE",
+          "points": 24.9,
+          "projectedPoints": 15.53,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4360310",
+          "playerId": 4360310,
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 16.42,
+          "projectedPoints": 24.95,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-3917232",
+          "playerId": 3917232,
+          "name": "Tyler Bass",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "BUF",
+          "proOpponent": "KC",
+          "points": 12.1,
+          "projectedPoints": 10.72,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-5081432",
+          "playerId": 5081432,
+          "name": "Antonio Williams",
+          "position": "WR",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "WSH",
+          "proOpponent": "ARI",
+          "points": 7.2,
+          "projectedPoints": 11.79,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4038441",
+          "playerId": 4038441,
+          "name": "Justice Hill",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "BAL",
+          "proOpponent": "HOU",
+          "points": 14.5,
+          "projectedPoints": 9.49,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4701936",
+          "playerId": 4701936,
+          "name": "Matthew Golden",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "GB",
+          "proOpponent": "LAR",
+          "points": 4.9,
+          "projectedPoints": 17.43,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4432665",
+          "playerId": 4432665,
+          "name": "Brock Bowers",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "LV",
+          "proOpponent": "CLE",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-3918298",
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "BUF",
+          "proOpponent": "KC",
+          "points": 3.54,
+          "projectedPoints": 19.37,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16027",
+          "playerId": -16027,
+          "name": "Buccaneers D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "TB",
+          "proOpponent": "CAR",
+          "points": 0,
+          "projectedPoints": 8.31,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-2576925",
+          "playerId": 2576925,
+          "name": "Darren Waller",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "CAR",
+          "proOpponent": "TB",
+          "points": 2.4,
+          "projectedPoints": 7.28,
+          "injuryStatus": "QUESTIONABLE"
+        }
+      ],
+      "awayLineup": [
+        {
+          "key": "espn-4696981",
+          "playerId": 4696981,
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "NYG",
+          "proOpponent": "IND",
+          "points": 7.3,
+          "projectedPoints": 19.08,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4241389",
+          "playerId": 4241389,
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "DAL",
+          "proOpponent": "PHI",
+          "points": 25.4,
+          "projectedPoints": 21.62,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4242335",
+          "playerId": 4242335,
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "IND",
+          "proOpponent": "NYG",
+          "points": 37.9,
+          "projectedPoints": 15.64,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3915511",
+          "playerId": 3915511,
+          "name": "Joe Burrow",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "CIN",
+          "proOpponent": "NO",
+          "points": 19.14,
+          "projectedPoints": 24.35,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4870808",
+          "playerId": 4870808,
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "ARI",
+          "proOpponent": "WSH",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4595348",
+          "playerId": 4595348,
+          "name": "Malik Nabers",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "NYG",
+          "proOpponent": "IND",
+          "points": 11.7,
+          "projectedPoints": 17.55,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4360248",
+          "playerId": 4360248,
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "ATL",
+          "proOpponent": "MIN",
+          "points": 4.9,
+          "projectedPoints": 8.48,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-3052587",
+          "playerId": 3052587,
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "TB",
+          "proOpponent": "CAR",
+          "points": 17.92,
+          "projectedPoints": 15.19,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4871023",
+          "playerId": 4871023,
+          "name": "Carnell Tate",
+          "position": "WR",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "TEN",
+          "proOpponent": "JAX",
+          "points": 27.1,
+          "projectedPoints": 12.45,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4429059",
+          "playerId": 4429059,
+          "name": "Woody Marks",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "HOU",
+          "proOpponent": "BAL",
+          "points": 8.8,
+          "projectedPoints": 8.74,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4683062",
+          "playerId": 4683062,
+          "name": "Xavier Worthy",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "KC",
+          "proOpponent": "BUF",
+          "points": 0,
+          "projectedPoints": 6.37,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4431459",
+          "playerId": 4431459,
+          "name": "Tyler Warren",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "IND",
+          "proOpponent": "NYG",
+          "points": 12.3,
+          "projectedPoints": 7.57,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16026",
+          "playerId": -16026,
+          "name": "Seahawks D/ST",
+          "position": "D/ST",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "SEA",
+          "proOpponent": "SF",
+          "points": 4,
+          "projectedPoints": 7.87,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-3043078",
+          "playerId": 3043078,
+          "name": "Derrick Henry",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "BAL",
+          "proOpponent": "HOU",
+          "points": 9.6,
+          "projectedPoints": 15.8,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4361741",
+          "playerId": 4361741,
+          "name": "Brock Purdy",
+          "position": "QB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4363538",
+          "playerId": 4363538,
+          "name": "Chad Ryland",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "ARI",
+          "proOpponent": "WSH",
+          "points": 4.8,
+          "projectedPoints": 7.64,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4366031",
+          "playerId": 4366031,
+          "name": "Tank Dell",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "HOU",
+          "proOpponent": "BAL",
+          "points": 10.4,
+          "projectedPoints": 10.3,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4869645",
+          "playerId": 4869645,
+          "name": "Caleb Douglas",
+          "position": "WR",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "MIA",
+          "proOpponent": "NYJ",
+          "points": 7.9,
+          "projectedPoints": 10.83,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn--16025",
+          "playerId": -16025,
+          "name": "49ers D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 16,
+          "projectedPoints": 9.59,
+          "injuryStatus": "NORMAL"
+        }
+      ]
+    },
+    {
+      "matchupKey": "2026-w12-m02",
+      "homeTeamKey": "2026-t05",
+      "awayTeamKey": "2026-t03",
+      "homeScore": 152.04,
+      "awayScore": 197.18,
+      "winnerTeamKey": "2026-t03",
+      "matchupType": "NONE",
+      "isPlayoff": false,
+      "homeProjected": 160.17999999999998,
+      "awayProjected": 165.24,
+      "homeLineup": [
+        {
+          "key": "espn-4239996",
+          "playerId": 4239996,
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "NO",
+          "proOpponent": "CIN",
+          "points": 11.9,
+          "projectedPoints": 11.78,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4426338",
+          "playerId": 4426338,
+          "name": "Bo Nix",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "DEN",
+          "proOpponent": "PIT",
+          "points": 2.46,
+          "projectedPoints": 13.65,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4372016",
+          "playerId": 4372016,
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "DEN",
+          "proOpponent": "PIT",
+          "points": 10.3,
+          "projectedPoints": 10.25,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16007",
+          "playerId": -16007,
+          "name": "Broncos D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "DEN",
+          "proOpponent": "PIT",
+          "points": 9,
+          "projectedPoints": 8.54,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-3126486",
+          "playerId": 3126486,
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 16.9,
+          "projectedPoints": 9.85,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4702555",
+          "playerId": 4702555,
+          "name": "Jonah Coleman",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "DEN",
+          "proOpponent": "PIT",
+          "points": 15.2,
+          "projectedPoints": 16.98,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4723820",
+          "playerId": 4723820,
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "NYJ",
+          "proOpponent": "MIA",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4890973",
+          "playerId": 4890973,
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "LV",
+          "proOpponent": "CLE",
+          "points": 13.8,
+          "projectedPoints": 16.41,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4837248",
+          "playerId": 4837248,
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "LV",
+          "proOpponent": "CLE",
+          "points": 11.96,
+          "projectedPoints": 16,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4832800",
+          "playerId": 4832800,
+          "name": "Denzel Boston",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "CLE",
+          "proOpponent": "LV",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-3040151",
+          "playerId": 3040151,
+          "name": "George Kittle",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 12.5,
+          "projectedPoints": 12.49,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4430878",
+          "playerId": 4430878,
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "SEA",
+          "proOpponent": "SF",
+          "points": 33.8,
+          "projectedPoints": 22.94,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4710855",
+          "playerId": 4710855,
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "LAR",
+          "proOpponent": "GB",
+          "points": 10.9,
+          "projectedPoints": 8.42,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4360078",
+          "playerId": 4360078,
+          "name": "Alec Pierce",
+          "position": "WR",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "IND",
+          "proOpponent": "NYG",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-2985659",
+          "playerId": 2985659,
+          "name": "Wil Lutz",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "DEN",
+          "proOpponent": "PIT",
+          "points": 4.4,
+          "projectedPoints": 6.92,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4362619",
+          "playerId": 4362619,
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 21.8,
+          "projectedPoints": 17.52,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4565185",
+          "playerId": 4565185,
+          "name": "Tai Felton",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 1.1,
+          "projectedPoints": 7.31,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4433971",
+          "playerId": 4433971,
+          "name": "Kyle McCord",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "MIA",
+          "proOpponent": "NYJ",
+          "points": 9.82,
+          "projectedPoints": 14.37,
+          "injuryStatus": "ACTIVE"
+        }
+      ],
+      "awayLineup": [
+        {
+          "key": "espn-4882093",
+          "playerId": 4882093,
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4361579",
+          "playerId": 4361579,
+          "name": "Javonte Williams",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "DAL",
+          "proOpponent": "PHI",
+          "points": 37.3,
+          "projectedPoints": 18.58,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4258173",
+          "playerId": 4258173,
+          "name": "Nico Collins",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "HOU",
+          "proOpponent": "BAL",
+          "points": 21.2,
+          "projectedPoints": 15.66,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3117251",
+          "playerId": 3117251,
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 18.1,
+          "projectedPoints": 18.79,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4038941",
+          "playerId": 4038941,
+          "name": "Justin Herbert",
+          "position": "QB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "LAC",
+          "proOpponent": "NE",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4429615",
+          "playerId": 4429615,
+          "name": "Zay Flowers",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "BAL",
+          "proOpponent": "HOU",
+          "points": 29,
+          "projectedPoints": 16.01,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-3046779",
+          "playerId": 3046779,
+          "name": "Jared Goff",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "DET",
+          "proOpponent": "CHI",
+          "points": 18.82,
+          "projectedPoints": 18.5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4239993",
+          "playerId": 4239993,
+          "name": "Tee Higgins",
+          "position": "WR",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "CIN",
+          "proOpponent": "NO",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4569987",
+          "playerId": 4569987,
+          "name": "Jaylen Warren",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "PIT",
+          "proOpponent": "DEN",
+          "points": 5.6,
+          "projectedPoints": 15.77,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-15847",
+          "playerId": 15847,
+          "name": "Travis Kelce",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "KC",
+          "proOpponent": "BUF",
+          "points": 11.1,
+          "projectedPoints": 11.73,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3912547",
+          "playerId": 3912547,
+          "name": "Sam Darnold",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "SEA",
+          "proOpponent": "SF",
+          "points": 16.04,
+          "projectedPoints": 13.02,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4360569",
+          "playerId": 4360569,
+          "name": "Jordan Mason",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 13.5,
+          "projectedPoints": 12.72,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4569603",
+          "playerId": 4569603,
+          "name": "Malik Washington",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "MIA",
+          "proOpponent": "NYJ",
+          "points": 3.3,
+          "projectedPoints": 8.62,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4373678",
+          "playerId": 4373678,
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "BUF",
+          "proOpponent": "KC",
+          "points": 6.3,
+          "projectedPoints": 9.21,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4430539",
+          "playerId": 4430539,
+          "name": "Brenton Strange",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 10.8,
+          "projectedPoints": 9.37,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-5083754",
+          "playerId": 5083754,
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "DAL",
+          "proOpponent": "PHI",
+          "points": 0,
+          "projectedPoints": 7.87,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-15818",
+          "playerId": 15818,
+          "name": "Keenan Allen",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 3.3,
+          "projectedPoints": 5.81,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4686361",
+          "playerId": 4686361,
+          "name": "Cam Little",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 16.3,
+          "projectedPoints": 13.21,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16005",
+          "playerId": -16005,
+          "name": "Browns D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "CLE",
+          "proOpponent": "LV",
+          "points": 9,
+          "projectedPoints": 9.1,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4240391",
+          "playerId": 4240391,
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "NE",
+          "proOpponent": "LAC",
+          "points": 14.72,
+          "projectedPoints": 14.87,
+          "injuryStatus": "QUESTIONABLE"
+        }
+      ]
+    },
+    {
+      "matchupKey": "2026-w12-m03",
+      "homeTeamKey": "2026-t02",
+      "awayTeamKey": "2026-t12",
+      "homeScore": 206.7,
+      "awayScore": 157.9,
+      "winnerTeamKey": "2026-t02",
+      "matchupType": "NONE",
+      "isPlayoff": false,
+      "homeProjected": 159.96,
+      "awayProjected": 178.25,
+      "homeLineup": [
+        {
+          "key": "espn-4567750",
+          "playerId": 4567750,
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "TB",
+          "proOpponent": "CAR",
+          "points": 19.4,
+          "projectedPoints": 10.59,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4685472",
+          "playerId": 4685472,
+          "name": "Tetairoa McMillan",
+          "position": "WR",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "CAR",
+          "proOpponent": "TB",
+          "points": 13.7,
+          "projectedPoints": 14.17,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4685512",
+          "playerId": 4685512,
+          "name": "Jadarian Price",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "SEA",
+          "proOpponent": "SF",
+          "points": 4.4,
+          "projectedPoints": 8.15,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4360761",
+          "playerId": 4360761,
+          "name": "Michael Wilson",
+          "position": "WR",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "ARI",
+          "proOpponent": "WSH",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4241416",
+          "playerId": 4241416,
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "CAR",
+          "proOpponent": "TB",
+          "points": 49,
+          "projectedPoints": 19,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4038815",
+          "playerId": 4038815,
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "PIT",
+          "proOpponent": "DEN",
+          "points": 7.4,
+          "projectedPoints": 8.95,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4385690",
+          "playerId": 4385690,
+          "name": "Dalton Kincaid",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "BUF",
+          "proOpponent": "KC",
+          "points": 3.3,
+          "projectedPoints": 8.4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4685702",
+          "playerId": 4685702,
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "CLE",
+          "proOpponent": "LV",
+          "points": 8.6,
+          "projectedPoints": 16.7,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4426354",
+          "playerId": 4426354,
+          "name": "George Pickens",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "DAL",
+          "proOpponent": "PHI",
+          "points": 11.7,
+          "projectedPoints": 15.62,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4711533",
+          "playerId": 4711533,
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "MIA",
+          "proOpponent": "NYJ",
+          "points": 18.3,
+          "projectedPoints": 15.37,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4571557",
+          "playerId": 4571557,
+          "name": "Spencer Shrader",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "IND",
+          "proOpponent": "NYG",
+          "points": 16.1,
+          "projectedPoints": 10.2,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16004",
+          "playerId": -16004,
+          "name": "Bengals D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "CIN",
+          "proOpponent": "NO",
+          "points": 8,
+          "projectedPoints": 9.74,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4696044",
+          "playerId": 4696044,
+          "name": "Kaelon Black",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 0.6,
+          "projectedPoints": 6.6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4689114",
+          "playerId": 4689114,
+          "name": "Jaxson Dart",
+          "position": "QB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "NYG",
+          "proOpponent": "IND",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4688380",
+          "playerId": 4688380,
+          "name": "Cam Ward",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "TEN",
+          "proOpponent": "JAX",
+          "points": 24.42,
+          "projectedPoints": 12.87,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-2578570",
+          "playerId": 2578570,
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "BAL",
+          "proOpponent": "HOU",
+          "points": 15.44,
+          "projectedPoints": 12.66,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4360698",
+          "playerId": 4360698,
+          "name": "Joe Milton III",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "PHI",
+          "proOpponent": "DAL",
+          "points": 35.74,
+          "projectedPoints": 16.97,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3116164",
+          "playerId": 3116164,
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "CIN",
+          "proOpponent": "NO",
+          "points": 2.1,
+          "projectedPoints": 9.4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4715355",
+          "playerId": 4715355,
+          "name": "Darius Cooper",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "PHI",
+          "proOpponent": "DAL",
+          "points": 2.4,
+          "projectedPoints": 8.26,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4360438",
+          "playerId": 4360438,
+          "name": "Brandon Aiyuk",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "None",
+          "proOpponent": "None",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        }
+      ],
+      "awayLineup": [
+        {
+          "key": "espn-4685278",
+          "playerId": 4685278,
+          "name": "Luther Burden III",
+          "position": "WR",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "CHI",
+          "proOpponent": "DET",
+          "points": 7.5,
+          "projectedPoints": 13.73,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3915416",
+          "playerId": 3915416,
+          "name": "DJ Moore",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "BUF",
+          "proOpponent": "KC",
+          "points": 3.5,
+          "projectedPoints": 13.07,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4035538",
+          "playerId": 4035538,
+          "name": "David Montgomery",
+          "position": "RB",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "HOU",
+          "proOpponent": "BAL",
+          "points": 6.9,
+          "projectedPoints": 12,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4361050",
+          "playerId": 4361050,
+          "name": "Isaiah Likely",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "NYG",
+          "proOpponent": "IND",
+          "points": 4,
+          "projectedPoints": 12.56,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4870795",
+          "playerId": 4870795,
+          "name": "Makai Lemon",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "PHI",
+          "proOpponent": "DAL",
+          "points": 15.1,
+          "projectedPoints": 7.44,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4568490",
+          "playerId": 4568490,
+          "name": "RJ Harvey",
+          "position": "RB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "DEN",
+          "proOpponent": "PIT",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4429096",
+          "playerId": 4429096,
+          "name": "Blake Corum",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "LAR",
+          "proOpponent": "GB",
+          "points": 33.5,
+          "projectedPoints": 15.18,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4695883",
+          "playerId": 4695883,
+          "name": "Jalen Coker",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "CAR",
+          "proOpponent": "TB",
+          "points": 32.2,
+          "projectedPoints": 9.21,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4685261",
+          "playerId": 4685261,
+          "name": "Germie Bernard",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "PIT",
+          "proOpponent": "DEN",
+          "points": 6.8,
+          "projectedPoints": 6.36,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4426348",
+          "playerId": 4426348,
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "WSH",
+          "proOpponent": "ARI",
+          "points": 7.1,
+          "projectedPoints": 23.39,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-2971573",
+          "playerId": 2971573,
+          "name": "Ka'imi Fairbairn",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "HOU",
+          "proOpponent": "BAL",
+          "points": 18.1,
+          "projectedPoints": 10.27,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3122840",
+          "playerId": 3122840,
+          "name": "Deshaun Watson",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "CLE",
+          "proOpponent": "LV",
+          "points": 17.4,
+          "projectedPoints": 20.43,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4248528",
+          "playerId": 4248528,
+          "name": "Christian Watson",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "GB",
+          "proOpponent": "LAR",
+          "points": 15.5,
+          "projectedPoints": 14.63,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4880281",
+          "playerId": 4880281,
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "NO",
+          "proOpponent": "CIN",
+          "points": 6.8,
+          "projectedPoints": 10.37,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4832955",
+          "playerId": 4832955,
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "KC",
+          "proOpponent": "BUF",
+          "points": 19.6,
+          "projectedPoints": 19.03,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16003",
+          "playerId": -16003,
+          "name": "Bears D/ST",
+          "position": "D/ST",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "CHI",
+          "proOpponent": "DET",
+          "points": 3,
+          "projectedPoints": 7.53,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4431452",
+          "playerId": 4431452,
+          "name": "Drake Maye",
+          "position": "QB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "NE",
+          "proOpponent": "LAC",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "OUT"
+        },
+        {
+          "key": "espn--16019",
+          "playerId": -16019,
+          "name": "Giants D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "NYG",
+          "proOpponent": "IND",
+          "points": 8,
+          "projectedPoints": 9.08,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4879194",
+          "playerId": 4879194,
+          "name": "Josh Cameron",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 10.8,
+          "projectedPoints": 11.8,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4241464",
+          "playerId": 4241464,
+          "name": "Mac Jones",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 16.8,
+          "projectedPoints": 14.88,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "matchupKey": "2026-w12-m04",
+      "homeTeamKey": "2026-t06",
+      "awayTeamKey": "2026-t11",
+      "homeScore": 202.8,
+      "awayScore": 145.14,
+      "winnerTeamKey": "2026-t06",
+      "matchupType": "NONE",
+      "isPlayoff": false,
+      "homeProjected": 177.85000000000002,
+      "awayProjected": 178.89000000000001,
+      "homeLineup": [
+        {
+          "key": "espn-4430807",
+          "playerId": 4430807,
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "ATL",
+          "proOpponent": "MIN",
+          "points": 31.3,
+          "projectedPoints": 20.15,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4428331",
+          "playerId": 4428331,
+          "name": "Rashee Rice",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "KC",
+          "proOpponent": "BUF",
+          "points": 3.9,
+          "projectedPoints": 11.21,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-16800",
+          "playerId": 16800,
+          "name": "Davante Adams",
+          "position": "WR",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "LAR",
+          "proOpponent": "GB",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-3139477",
+          "playerId": 3139477,
+          "name": "Patrick Mahomes",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "KC",
+          "proOpponent": "BUF",
+          "points": 7.16,
+          "projectedPoints": 18.55,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-12483",
+          "playerId": 12483,
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "LAR",
+          "proOpponent": "GB",
+          "points": 3.6,
+          "projectedPoints": 15.68,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4569173",
+          "playerId": 4569173,
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "NE",
+          "proOpponent": "LAC",
+          "points": 46,
+          "projectedPoints": 13.96,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4432577",
+          "playerId": 4432577,
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "HOU",
+          "proOpponent": "BAL",
+          "points": 27.54,
+          "projectedPoints": 22.93,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4047650",
+          "playerId": 4047650,
+          "name": "DK Metcalf",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "PIT",
+          "proOpponent": "DEN",
+          "points": 11.6,
+          "projectedPoints": 9.72,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4575131",
+          "playerId": 4575131,
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "WSH",
+          "proOpponent": "ARI",
+          "points": 15.7,
+          "projectedPoints": 12.37,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3121023",
+          "playerId": 3121023,
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "PHI",
+          "proOpponent": "DAL",
+          "points": 1.9,
+          "projectedPoints": 8.47,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4249087",
+          "playerId": 4249087,
+          "name": "Matt Gay",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "LV",
+          "proOpponent": "CLE",
+          "points": 14.5,
+          "projectedPoints": 7.55,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4430737",
+          "playerId": 4430737,
+          "name": "Kyren Williams",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "LAR",
+          "proOpponent": "GB",
+          "points": 16.5,
+          "projectedPoints": 18.02,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-16737",
+          "playerId": 16737,
+          "name": "Mike Evans",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "SF",
+          "proOpponent": "SEA",
+          "points": 5.9,
+          "projectedPoints": 13.66,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4361307",
+          "playerId": 4361307,
+          "name": "Trey McBride",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "ARI",
+          "proOpponent": "WSH",
+          "points": 17.7,
+          "projectedPoints": 14.8,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4429086",
+          "playerId": 4429086,
+          "name": "Michael Mayer",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "LV",
+          "proOpponent": "CLE",
+          "points": 17.3,
+          "projectedPoints": 7.59,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16002",
+          "playerId": -16002,
+          "name": "Bills D/ST",
+          "position": "D/ST",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "BUF",
+          "proOpponent": "KC",
+          "points": 5,
+          "projectedPoints": 7.02,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4428718",
+          "playerId": 4428718,
+          "name": "Tre Tucker",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "LV",
+          "proOpponent": "CLE",
+          "points": 3.4,
+          "projectedPoints": 8.43,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4569559",
+          "playerId": 4569559,
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "NO",
+          "proOpponent": "CIN",
+          "points": 10.7,
+          "projectedPoints": 8,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16020",
+          "playerId": -16020,
+          "name": "Jets D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "NYJ",
+          "proOpponent": "MIA",
+          "points": 13,
+          "projectedPoints": 8.97,
+          "injuryStatus": "NORMAL"
+        }
+      ],
+      "awayLineup": [
+        {
+          "key": "espn-4361370",
+          "playerId": 4361370,
+          "name": "Chris Olave",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "NO",
+          "proOpponent": "CIN",
+          "points": 24.9,
+          "projectedPoints": 15.01,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4362238",
+          "playerId": 4362238,
+          "name": "Chase Brown",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "CIN",
+          "proOpponent": "NO",
+          "points": 4,
+          "projectedPoints": 17.22,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3929630",
+          "playerId": 3929630,
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "PHI",
+          "proOpponent": "DAL",
+          "points": 0.7,
+          "projectedPoints": 15.72,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4612826",
+          "playerId": 4612826,
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "LAC",
+          "proOpponent": "NE",
+          "points": 5.8,
+          "projectedPoints": 11.96,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4723086",
+          "playerId": 4723086,
+          "name": "Colston Loveland",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "CHI",
+          "proOpponent": "DET",
+          "points": 0.5,
+          "projectedPoints": 10.61,
+          "injuryStatus": "OUT"
+        },
+        {
+          "key": "espn-4572680",
+          "playerId": 4572680,
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "GB",
+          "proOpponent": "LAR",
+          "points": 4.4,
+          "projectedPoints": 9.05,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4432620",
+          "playerId": 4432620,
+          "name": "Parker Washington",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4608686",
+          "playerId": 4608686,
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "CHI",
+          "proOpponent": "DET",
+          "points": 15.9,
+          "projectedPoints": 8.16,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4567104",
+          "playerId": 4567104,
+          "name": "Will Reichard",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 4,
+          "projectedPoints": 11.62,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4688813",
+          "playerId": 4688813,
+          "name": "Josh Downs",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "KC",
+          "proOpponent": "BUF",
+          "points": 2.3,
+          "projectedPoints": 8.11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3042519",
+          "playerId": 3042519,
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 14,
+          "projectedPoints": 10.89,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4361432",
+          "playerId": 4361432,
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "NE",
+          "proOpponent": "LAC",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16016",
+          "playerId": -16016,
+          "name": "Vikings D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 21,
+          "projectedPoints": 9.04,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4431611",
+          "playerId": 4431611,
+          "name": "Caleb Williams",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "CHI",
+          "proOpponent": "DET",
+          "points": 29.3,
+          "projectedPoints": 17.18,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16030",
+          "playerId": -16030,
+          "name": "Jaguars D/ST",
+          "position": "D/ST",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 4,
+          "projectedPoints": 8.87,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-4373626",
+          "playerId": 4373626,
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "ARI",
+          "proOpponent": "WSH",
+          "points": 15.6,
+          "projectedPoints": 8.74,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4433970",
+          "playerId": 4433970,
+          "name": "J.J. McCarthy",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "NYG",
+          "proOpponent": "IND",
+          "points": 12.62,
+          "projectedPoints": 17.73,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4569618",
+          "playerId": 4569618,
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "NYJ",
+          "proOpponent": "MIA",
+          "points": 12.4,
+          "projectedPoints": 14.95,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-15864",
+          "playerId": 15864,
+          "name": "Geno Smith",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "NYJ",
+          "proOpponent": "MIA",
+          "points": 14.52,
+          "projectedPoints": 16.54,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4262921",
+          "playerId": 4262921,
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 15.4,
+          "projectedPoints": 21.31,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "matchupKey": "2026-w12-m05",
+      "homeTeamKey": "2026-t13",
+      "awayTeamKey": "2026-t10",
+      "homeScore": 244.2,
+      "awayScore": 194.58,
+      "winnerTeamKey": "2026-t13",
+      "matchupType": "NONE",
+      "isPlayoff": false,
+      "homeProjected": 182.85999999999996,
+      "awayProjected": 174.13000000000002,
+      "homeLineup": [
+        {
+          "key": "espn-4429795",
+          "playerId": 4429795,
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "DET",
+          "proOpponent": "CHI",
+          "points": 59.2,
+          "projectedPoints": 28.9,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4429160",
+          "playerId": 4429160,
+          "name": "De'Von Achane",
+          "position": "RB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "MIA",
+          "proOpponent": "NYJ",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4362628",
+          "playerId": 4362628,
+          "name": "Ja'Marr Chase",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "CIN",
+          "proOpponent": "NO",
+          "points": 2.5,
+          "projectedPoints": 25.19,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3916387",
+          "playerId": 3916387,
+          "name": "Lamar Jackson",
+          "position": "QB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "BAL",
+          "proOpponent": "HOU",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4241478",
+          "playerId": 4241478,
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "PHI",
+          "proOpponent": "DAL",
+          "points": 53,
+          "projectedPoints": 15.15,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4360689",
+          "playerId": 4360689,
+          "name": "Tyler Shough",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "NO",
+          "proOpponent": "CIN",
+          "points": 13.22,
+          "projectedPoints": 14.82,
+          "injuryStatus": "OUT"
+        },
+        {
+          "key": "espn-2976212",
+          "playerId": 2976212,
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "WSH",
+          "proOpponent": "ARI",
+          "points": 13.6,
+          "projectedPoints": 12.76,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-5083076",
+          "playerId": 5083076,
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "CLE",
+          "proOpponent": "LV",
+          "points": 10.9,
+          "projectedPoints": 11.62,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-3916433",
+          "playerId": 3916433,
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "JAX",
+          "proOpponent": "TEN",
+          "points": 12,
+          "projectedPoints": 14.24,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4036133",
+          "playerId": 4036133,
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 17.3,
+          "projectedPoints": 10.82,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4697815",
+          "playerId": 4697815,
+          "name": "Rachaad White",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "WSH",
+          "proOpponent": "ARI",
+          "points": 2.6,
+          "projectedPoints": 1.71,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4597500",
+          "playerId": 4597500,
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "NYJ",
+          "proOpponent": "MIA",
+          "points": 17.5,
+          "projectedPoints": 11.25,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4371733",
+          "playerId": 4371733,
+          "name": "Kenny Gainwell",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "TB",
+          "proOpponent": "CAR",
+          "points": 6.3,
+          "projectedPoints": 9.44,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4426388",
+          "playerId": 4426388,
+          "name": "Jameson Williams",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "DET",
+          "proOpponent": "CHI",
+          "points": 14,
+          "projectedPoints": 12.83,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4685720",
+          "playerId": 4685720,
+          "name": "Bryce Young",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "CAR",
+          "proOpponent": "TB",
+          "points": 23.16,
+          "projectedPoints": 15.26,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-5082424",
+          "playerId": 5082424,
+          "name": "Dominic Zvada",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "NYG",
+          "proOpponent": "IND",
+          "points": 9.5,
+          "projectedPoints": 11.13,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4429084",
+          "playerId": 4429084,
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "IND",
+          "proOpponent": "NYG",
+          "points": 17.42,
+          "projectedPoints": 14.42,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16028",
+          "playerId": -16028,
+          "name": "Commanders D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "WSH",
+          "proOpponent": "ARI",
+          "points": 23,
+          "projectedPoints": 9.86,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-3116389",
+          "playerId": 3116389,
+          "name": "Samaje Perine",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "CIN",
+          "proOpponent": "NO",
+          "points": 6.4,
+          "projectedPoints": 9.2,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-5081397",
+          "playerId": 5081397,
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "CLE",
+          "proOpponent": "LV",
+          "points": 6.1,
+          "projectedPoints": 11.76,
+          "injuryStatus": "ACTIVE"
+        }
+      ],
+      "awayLineup": [
+        {
+          "key": "espn-4374302",
+          "playerId": 4374302,
+          "name": "Amon-Ra St. Brown",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "DET",
+          "proOpponent": "CHI",
+          "points": 26.6,
+          "projectedPoints": 19.1,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4047646",
+          "playerId": 4047646,
+          "name": "A.J. Brown",
+          "position": "WR",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "NE",
+          "proOpponent": "LAC",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4427366",
+          "playerId": 4427366,
+          "name": "Breece Hall",
+          "position": "RB",
+          "lineupSlot": "RB/WR",
+          "slotPosition": "RB/WR",
+          "proTeam": "NYJ",
+          "proOpponent": "MIA",
+          "points": 2.3,
+          "projectedPoints": 14.7,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4259545",
+          "playerId": 4259545,
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "CHI",
+          "proOpponent": "DET",
+          "points": 29.2,
+          "projectedPoints": 14.78,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16034",
+          "playerId": -16034,
+          "name": "Texans D/ST",
+          "position": "D/ST",
+          "lineupSlot": "D/ST",
+          "slotPosition": "D/ST",
+          "proTeam": "HOU",
+          "proOpponent": "BAL",
+          "points": 4,
+          "projectedPoints": 8.75,
+          "injuryStatus": "NORMAL"
+        },
+        {
+          "key": "espn-3953687",
+          "playerId": 3953687,
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "lineupSlot": "K",
+          "slotPosition": "K",
+          "proTeam": "DAL",
+          "proOpponent": "PHI",
+          "points": 9.9,
+          "projectedPoints": 11.24,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-3916148",
+          "playerId": 3916148,
+          "name": "Tony Pollard",
+          "position": "RB",
+          "lineupSlot": "RB/WR/TE",
+          "slotPosition": "RB/WR/TE",
+          "proTeam": "TEN",
+          "proOpponent": "JAX",
+          "points": 14.2,
+          "projectedPoints": 15.69,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4426385",
+          "playerId": 4426385,
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "lineupSlot": "OP",
+          "slotPosition": "OP",
+          "proTeam": "SEA",
+          "proOpponent": "SF",
+          "points": 10,
+          "projectedPoints": 12.39,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4685247",
+          "playerId": 4685247,
+          "name": "Braelon Allen",
+          "position": "RB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "NYJ",
+          "proOpponent": "MIA",
+          "points": 8.4,
+          "projectedPoints": 8.92,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-14880",
+          "playerId": 14880,
+          "name": "Kirk Cousins",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "MIN",
+          "proOpponent": "ATL",
+          "points": 9.24,
+          "projectedPoints": 18.71,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4686468",
+          "playerId": 4686468,
+          "name": "Seth McGowan",
+          "position": "RB",
+          "lineupSlot": "IR",
+          "slotPosition": "IR",
+          "proTeam": "IND",
+          "proOpponent": "NYG",
+          "points": 0,
+          "projectedPoints": 0,
+          "injuryStatus": "QUESTIONABLE"
+        },
+        {
+          "key": "espn-4379399",
+          "playerId": 4379399,
+          "name": "James Cook III",
+          "position": "RB",
+          "lineupSlot": "RB",
+          "slotPosition": "RB",
+          "proTeam": "BUF",
+          "proOpponent": "KC",
+          "points": 24.5,
+          "projectedPoints": 15.96,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-2577417",
+          "playerId": 2577417,
+          "name": "Dak Prescott",
+          "position": "QB",
+          "lineupSlot": "QB",
+          "slotPosition": "QB",
+          "proTeam": "DAL",
+          "proOpponent": "PHI",
+          "points": 25.54,
+          "projectedPoints": 20.67,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4430027",
+          "playerId": 4430027,
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "lineupSlot": "TE",
+          "slotPosition": "TE",
+          "proTeam": "DET",
+          "proOpponent": "CHI",
+          "points": 13.4,
+          "projectedPoints": 10.96,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4360635",
+          "playerId": 4360635,
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "WSH",
+          "proOpponent": "ARI",
+          "points": 6.8,
+          "projectedPoints": 9.58,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4431299",
+          "playerId": 4431299,
+          "name": "Rome Odunze",
+          "position": "WR",
+          "lineupSlot": "WR",
+          "slotPosition": "WR",
+          "proTeam": "CHI",
+          "proOpponent": "DET",
+          "points": 25.7,
+          "projectedPoints": 11.18,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn-4360423",
+          "playerId": 4360423,
+          "name": "Michael Penix Jr.",
+          "position": "QB",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "ATL",
+          "proOpponent": "MIN",
+          "points": 7.7,
+          "projectedPoints": 12.37,
+          "injuryStatus": "INJURY_RESERVE"
+        },
+        {
+          "key": "espn-4431492",
+          "playerId": 4431492,
+          "name": "Roman Wilson",
+          "position": "WR",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "PIT",
+          "proOpponent": "DEN",
+          "points": 4.7,
+          "projectedPoints": 6.46,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "key": "espn--16014",
+          "playerId": -16014,
+          "name": "Rams D/ST",
+          "position": "D/ST",
+          "lineupSlot": "BE",
+          "slotPosition": "BE",
+          "proTeam": "LAR",
+          "proOpponent": "GB",
+          "points": 12,
+          "projectedPoints": 10.28,
+          "injuryStatus": "NORMAL"
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "transactionKey": "2026-w12-x0003",
+      "teamKey": "2026-t02",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795575297182,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-3128429",
+          "playerId": 3128429,
+          "player": "Courtland Sutton",
+          "fromTeamKey": "2026-t02",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0006",
+      "teamKey": "2026-t05",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795520356616,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-3886598",
+          "playerId": 3886598,
+          "player": "Jauan Jennings",
+          "fromTeamKey": "2026-t05",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0007",
+      "teamKey": "2026-t05",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795714757899,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4433971",
+          "playerId": 4433971,
+          "player": "Kyle McCord",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t05"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4430841",
+          "playerId": 4430841,
+          "player": "Carson Beck",
+          "fromTeamKey": "2026-t05",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0011",
+      "teamKey": "2026-t02",
+      "type": "WAIVER",
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "scoringPeriod": 12,
+      "date": 1795594766284,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4603186",
+          "playerId": 4603186,
+          "player": "Jack Bech",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t02"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0014",
+      "teamKey": "2026-t06",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766285,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn--16020",
+          "playerId": -16020,
+          "player": "Jets D/ST",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t06"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4362478",
+          "playerId": 4362478,
+          "player": "Emari Demercado",
+          "fromTeamKey": "2026-t06",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0015",
+      "teamKey": "2026-t06",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766283,
+      "bidAmount": 1,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4569559",
+          "playerId": 4569559,
+          "player": "Devaughn Vele",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t06"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4431431",
+          "playerId": 4431431,
+          "player": "Corey Kiner",
+          "fromTeamKey": "2026-t06",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0019",
+      "teamKey": "2026-t12",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795825027343,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4241464",
+          "playerId": 4241464,
+          "player": "Mac Jones",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t12"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4240391",
+          "playerId": 4240391,
+          "player": "Tommy DeVito",
+          "fromTeamKey": "2026-t12",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0023",
+      "teamKey": "2026-t05",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795606164231,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-4686658",
+          "playerId": 4686658,
+          "player": "Mike Washington Jr.",
+          "fromTeamKey": "2026-t05",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0024",
+      "teamKey": "2026-t05",
+      "type": "WAIVER",
+      "status": "PENDING",
+      "scoringPeriod": 12,
+      "date": 1795576793494,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4428718",
+          "playerId": 4428718,
+          "player": "Tre Tucker",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t05"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0030",
+      "teamKey": "2026-t09",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766282,
+      "bidAmount": 11,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4603186",
+          "playerId": 4603186,
+          "player": "Jack Bech",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t09"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4682648",
+          "playerId": 4682648,
+          "player": "Malachi Fields",
+          "fromTeamKey": "2026-t09",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0031",
+      "teamKey": "2026-t10",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795605243324,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn--16014",
+          "playerId": -16014,
+          "player": "Rams D/ST",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t10"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0032",
+      "teamKey": "2026-t09",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795974354692,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-2576925",
+          "playerId": 2576925,
+          "player": "Darren Waller",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t09"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0035",
+      "teamKey": "2026-t05",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795605727009,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4605951",
+          "playerId": 4605951,
+          "player": "CJ Daniels",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t05"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0037",
+      "teamKey": "2026-t04",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795836138228,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4429020",
+          "playerId": 4429020,
+          "player": "DJ Uiagalelei",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t04"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0038",
+      "teamKey": "2026-t03",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795823443895,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn--16005",
+          "playerId": -16005,
+          "player": "Browns D/ST",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t03"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0048",
+      "teamKey": "2026-t05",
+      "type": "WAIVER",
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "scoringPeriod": 12,
+      "date": 1795594766284,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4428718",
+          "playerId": 4428718,
+          "player": "Tre Tucker",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t05"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0049",
+      "teamKey": "2026-t05",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795520347426,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-3054850",
+          "playerId": 3054850,
+          "player": "Alvin Kamara",
+          "fromTeamKey": "2026-t05",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0052",
+      "teamKey": "2026-t05",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795605776191,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4565185",
+          "playerId": 4565185,
+          "player": "Tai Felton",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t05"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0053",
+      "teamKey": "2026-t04",
+      "type": "WAIVER",
+      "status": "CANCELED",
+      "scoringPeriod": 12,
+      "date": 1795836146607,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4240391",
+          "playerId": 4240391,
+          "player": "Tommy DeVito",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t04"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0055",
+      "teamKey": "2026-t09",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795974347006,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-4603186",
+          "playerId": 4603186,
+          "player": "Jack Bech",
+          "fromTeamKey": "2026-t09",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0058",
+      "teamKey": "2026-t05",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795604972181,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4430841",
+          "playerId": 4430841,
+          "player": "Carson Beck",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t05"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-8439",
+          "playerId": 8439,
+          "player": "Aaron Rodgers",
+          "fromTeamKey": "2026-t05",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0059",
+      "teamKey": "2026-t02",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795631193991,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4360438",
+          "playerId": 4360438,
+          "player": "Brandon Aiyuk",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t02"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4870847",
+          "playerId": 4870847,
+          "player": "Ja'Kobi Lane",
+          "fromTeamKey": "2026-t02",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0060",
+      "teamKey": "2026-t13",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766284,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-3116389",
+          "playerId": 3116389,
+          "player": "Samaje Perine",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t13"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4635008",
+          "playerId": 4635008,
+          "player": "Keon Coleman",
+          "fromTeamKey": "2026-t13",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0061",
+      "teamKey": "2026-t03",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795823390337,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-3121422",
+          "playerId": 3121422,
+          "player": "Terry McLaurin",
+          "fromTeamKey": "2026-t03",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0062",
+      "teamKey": "2026-t13",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795531260178,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-3917792",
+          "playerId": 3917792,
+          "player": "Daniel Jones",
+          "fromTeamKey": "2026-t13",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0066",
+      "teamKey": "2026-t12",
+      "type": "WAIVER",
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "scoringPeriod": 12,
+      "date": 1795594766283,
+      "bidAmount": 2,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4429084",
+          "playerId": 4429084,
+          "player": "Anthony Richardson Sr.",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t12"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4433971",
+          "playerId": 4433971,
+          "player": "Kyle McCord",
+          "fromTeamKey": "2026-t12",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0067",
+      "teamKey": "2026-t12",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795514933225,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-4883647",
+          "playerId": 4883647,
+          "player": "Elic Ayomanor",
+          "fromTeamKey": "2026-t12",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0073",
+      "teamKey": "2026-t04",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795905436021,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-4429020",
+          "playerId": 4429020,
+          "player": "DJ Uiagalelei",
+          "fromTeamKey": "2026-t04",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0075",
+      "teamKey": "2026-t12",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795779153464,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4879194",
+          "playerId": 4879194,
+          "player": "Josh Cameron",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t12"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0076",
+      "teamKey": "2026-t09",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795703830732,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn--16027",
+          "playerId": -16027,
+          "player": "Buccaneers D/ST",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t09"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4686422",
+          "playerId": 4686422,
+          "player": "Xavier Hutchinson",
+          "fromTeamKey": "2026-t09",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0077",
+      "teamKey": "2026-t05",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795520386619,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-3116365",
+          "playerId": 3116365,
+          "player": "Mark Andrews",
+          "fromTeamKey": "2026-t05",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0080",
+      "teamKey": "2026-t05",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795604821122,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4362619",
+          "playerId": 4362619,
+          "player": "Chris Rodriguez Jr.",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t05"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0087",
+      "teamKey": "2026-t03",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795741340920,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn--16012",
+          "playerId": -16012,
+          "player": "Chiefs D/ST",
+          "fromTeamKey": "2026-t03",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0090",
+      "teamKey": "2026-t05",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795649479776,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "DROP",
+          "playerKey": "espn-4605951",
+          "playerId": 4605951,
+          "player": "CJ Daniels",
+          "fromTeamKey": "2026-t05",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0094",
+      "teamKey": "2026-t13",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766283,
+      "bidAmount": 2,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn--16028",
+          "playerId": -16028,
+          "player": "Commanders D/ST",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t13"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-2576925",
+          "playerId": 2576925,
+          "player": "Darren Waller",
+          "fromTeamKey": "2026-t13",
+          "toTeamKey": "2026-t00"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn--16033",
+          "playerId": -16033,
+          "player": "Ravens D/ST",
+          "fromTeamKey": "2026-t13",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0097",
+      "teamKey": "2026-t06",
+      "type": "WAIVER",
+      "status": "CANCELED",
+      "scoringPeriod": 12,
+      "date": 1795583308277,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4569559",
+          "playerId": 4569559,
+          "player": "Devaughn Vele",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t06"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4047650",
+          "playerId": 4047650,
+          "player": "DK Metcalf",
+          "fromTeamKey": "2026-t06",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0098",
+      "teamKey": "2026-t03",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795939507207,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4240391",
+          "playerId": 4240391,
+          "player": "Tommy DeVito",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t03"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0105",
+      "teamKey": "2026-t02",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766284,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4715355",
+          "playerId": 4715355,
+          "player": "Darius Cooper",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t02"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0107",
+      "teamKey": "2026-t13",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795714830771,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-5081397",
+          "playerId": 5081397,
+          "player": "Dylan Sampson",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t13"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0111",
+      "teamKey": "2026-t06",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766283,
+      "bidAmount": 2,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4428718",
+          "playerId": 4428718,
+          "player": "Tre Tucker",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t06"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-3116165",
+          "playerId": 3116165,
+          "player": "Chris Godwin Jr.",
+          "fromTeamKey": "2026-t06",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0113",
+      "teamKey": "2026-t12",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766284,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4240391",
+          "playerId": 4240391,
+          "player": "Tommy DeVito",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t12"
+        },
+        {
+          "type": "DROP",
+          "playerKey": "espn-4433971",
+          "playerId": 4433971,
+          "player": "Kyle McCord",
+          "fromTeamKey": "2026-t12",
+          "toTeamKey": "2026-t00"
+        }
+      ]
+    },
+    {
+      "transactionKey": "2026-w12-x0115",
+      "teamKey": "2026-t13",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "scoringPeriod": 12,
+      "date": 1795594766282,
+      "bidAmount": 5,
+      "items": [
+        {
+          "type": "ADD",
+          "playerKey": "espn-4429084",
+          "playerId": 4429084,
+          "player": "Anthony Richardson Sr.",
+          "fromTeamKey": "2026-t00",
+          "toTeamKey": "2026-t13"
+        }
+      ]
+    }
+  ]
+}
